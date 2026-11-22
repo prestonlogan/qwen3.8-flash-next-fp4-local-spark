@@ -1,5 +1,7 @@
 # Qwen3.8-Flash-Next-FP4-Local on one DGX Spark: ~55 tok/s prose
 
+[![Follow @iamprestonlogan on X](https://img.shields.io/badge/Follow-%40iamprestonlogan-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iamprestonlogan)
+
 This is a single-Spark serving recipe for [`nvidia/Qwen3.8-Flash-Next-FP4-Local`](https://huggingface.co/nvidia/Qwen3.8-Flash-Next-FP4-Local), NVIDIA's QAD-trained FP4 checkpoint. It adds a small vLLM plugin (`x/fp4patch.py` plus Triton kernels in `x/fp4x_kernels.py`) that speeds up the per-token decode path on GB10.
 
 It starts from the model card's Spark recipe and runs on the `eugr/spark-vllm-b12x` image (vLLM 0.1.dev21830, b12x backends). The target weights are unchanged. Every change happens at serve time, plus a self-distilled draft-model patch that can only affect speed.
