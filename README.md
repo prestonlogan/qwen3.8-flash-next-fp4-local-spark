@@ -1,3 +1,7 @@
+<p align="center">
+  <img alt="Qwen3.8 Flash Next FP4 on one DGX Spark with vLLM: 55 tokens per second on prose, 1.5 times the model card recipe, 72 on code, 54 on sampled prose and 98 total across 4 users" src="media/header.jpg">
+</p>
+
 # Qwen3.8-Flash-Next-FP4-Local on one DGX Spark: ~55 tok/s prose
 
 [![Follow @iamprestonlogan on X](https://img.shields.io/badge/Follow-%40iamprestonlogan-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iamprestonlogan)
